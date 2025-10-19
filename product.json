@@ -1,0 +1,52 @@
+[
+    {
+        "name": "iPhone 14",
+        "price": 999,
+        "description": "Latest iPhone with advanced features",
+        "image": "https://example.com/iphone14.jpg",
+        "category": "Electronics",
+        "quantity": 50,
+        "rating": 4.5,
+        "reviews": 120,
+        "isFeatured": true,
+        "company": "apple"
+    },
+        {
+        "name": "iPhone 13",
+        "price": 108,
+        "description": "Latest iPhone with advanced features",
+        "image": "https://example.com/iphone14.jpg",
+        "category": "Electronics",
+        "quantity": 50,
+        "rating": 4.5,
+        "reviews": 120,
+        "isFeatured": true,
+        "company": "apple"
+    },
+        {
+        "name": "Galaxy S23",
+        "price": 809,
+        "description": "Samsung flagship smartphone",
+        "image": "https://example.com/galaxys23.jpg",
+        "category": "Electronics",
+        "quantity": 30,
+        "rating": 4.3,
+        "reviews": 85,
+        "isFeatured": true,
+        "company": "samsung"
+    },
+    {
+        "name": "Galaxy S24",
+        "price": 899,
+        "description": "Samsung flagship smartphone",
+        "image": "https://example.com/galaxys23.jpg",
+        "category": "Electronics",
+        "quantity": 30,
+        "rating": 4.3,
+        "reviews": 85,
+        "isFeatured": true,
+        "company": "samsung"
+    }
+    
+    
+]
